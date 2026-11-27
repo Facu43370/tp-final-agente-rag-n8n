@@ -1,0 +1,13 @@
+plato,categoria,precio,stock,activo
+Menú del día: Pollo al horno con papas + flan,Menú del día,11500,25,SI
+Milanesa de carne con papas fritas,Principal,12000,20,SI
+Milanesa napolitana con puré,Principal,13500,12,SI
+Tarta de jamón y queso (porción),Principal,6500,10,SI
+Tarta de verdura (porción),Principal,6000,8,SI
+Empanada de carne,Empanada,1600,60,SI
+Empanada de jamón y queso,Empanada,1600,40,SI
+Empanada de humita,Empanada,1600,0,SI
+Flan casero con dulce de leche,Postre,3500,15,SI
+Ensalada de frutas,Postre,3000,10,SI
+Agua mineral 500 ml,Bebida,1500,30,SI
+Gaseosa 500 ml,Bebida,2200,30,SI
